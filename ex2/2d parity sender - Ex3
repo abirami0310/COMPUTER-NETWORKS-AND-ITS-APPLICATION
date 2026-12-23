@@ -8,7 +8,7 @@ void getdata()
     scanf("%d",&r);
     printf("Enter number of columns: ");
     scanf("%d",&c);
-    printf("Enter %d bits row wise:\n",r*c);
+    printf("Enter %d  bits row wise:\n",r*c);
     for(i=0;i<r;i++)
         for(j=0;j<c;j++)
             scanf("%d",&data[i][j]);
